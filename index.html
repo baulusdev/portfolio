@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luis Herzog · Portfolio</title>
+  <meta name="description" content="Luis Herzog: trainee in international sourcing in Hong Kong. Between Nürnberg and Hong Kong.">
+  <meta property="og:title" content="Luis Herzog · Portfolio">
+  <meta property="og:description" content="Trainee in international sourcing in Hong Kong. Between Nürnberg and Hong Kong.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <!-- reveal.js 6 + the built-in "simple" theme -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@6.0.2/dist/reset.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@6.0.2/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@6.0.2/dist/theme/simple.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Language switch (stays fixed while scrolling) -->
+  <div class="lang-switch" role="group" aria-label="Language">
+    <button type="button" data-lang="en" aria-pressed="true">EN</button>
+    <span aria-hidden="true">/</span>
+    <button type="button" data-lang="de" aria-pressed="false">DE</button>
+  </div>
+
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- 1 · Hero -->
+      <section id="hello" class="hero">
+        <div class="hero-grid">
+          <img class="portrait" src="assets/img/luis.jpg" alt="Portrait of Luis Herzog" width="720" height="864">
+          <div>
+            <p class="eyebrow" data-i18n="hero.eyebrow">Portfolio</p>
+            <h1 data-i18n="hero.title">Hi, I'm Luis.</h1>
+            <p class="lead" data-i18n="hero.lead">Trainee in international sourcing in Hong Kong. Rooted in Nürnberg, at home in Hong Kong.</p>
+            <p class="hint" data-i18n="hero.hint">Scroll to get to know me ↓</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2 · Question: what brings you here? -->
+      <section id="question">
+        <p class="eyebrow" data-i18n="q1.eyebrow">A question for you</p>
+        <h2 data-i18n="q1.title">What brings you here?</h2>
+        <div class="choices" data-question="purpose">
+          <button type="button" class="choice" data-answer="hiring" data-goto="what-i-do" data-i18n="q1.hiring">I'm hiring</button>
+          <button type="button" class="choice" data-answer="sourcing" data-goto="work" data-i18n="q1.sourcing">I work in sourcing</button>
+          <button type="button" class="choice" data-answer="curious" data-goto="about" data-i18n="q1.curious">Just curious</button>
+        </div>
+        <p class="reply" aria-live="polite"></p>
+        <p class="hint" data-i18n="q1.hint">Or just keep scrolling.</p>
+      </section>
+
+      <!-- 3 · About -->
+      <section id="about">
+        <p class="eyebrow" data-i18n="about.eyebrow">About me</p>
+        <h2 data-i18n="about.title">From Nürnberg to Hong Kong</h2>
+        <p data-i18n="about.p1">After my Abitur in Germany I came to Hong Kong for a voluntary social year (FSJ), working with the YMCA at a primary school and in after-school care.</p>
+        <p data-i18n="about.p2">I stayed. Today I'm doing my apprenticeship in wholesale and foreign trade here, right where products start their journey to the shelf.</p>
+      </section>
+
+      <!-- 4 · Journey (timeline, revealed while scrolling) -->
+      <section id="journey">
+        <p class="eyebrow" data-i18n="journey.eyebrow">Journey</p>
+        <h2 data-i18n="journey.title">The path so far</h2>
+        <ol class="timeline">
+          <li>
+            <strong>Nürnberg</strong>
+            <span data-i18n="journey.s1">Abitur in Germany</span>
+          </li>
+          <li>
+            <strong data-i18n="journey.s2t">Hong Kong · FSJ</strong>
+            <span data-i18n="journey.s2">Voluntary social year: YMCA, primary school, after-school care</span>
+          </li>
+          <li>
+            <strong data-i18n="journey.s3t">Hong Kong · Apprenticeship</strong>
+            <span data-i18n="journey.s3">Trainee in international sourcing, rotating through product and sourcing teams</span>
+          </li>
+          <li class="next">
+            <strong data-i18n="journey.s4t">Next</strong>
+            <span data-i18n="journey.s4">A year of Mandarin in China or Taiwan, then merchandising</span>
+          </li>
+        </ol>
+      </section>
+
+      <!-- 5 · What I do -->
+      <section id="what-i-do">
+        <p class="eyebrow" data-i18n="do.eyebrow">What I do</p>
+        <h2 data-i18n="do.title">Sourcing, from factory to shelf</h2>
+        <div class="cols">
+          <div>
+            <h3 data-i18n="do.c1t">Sourcing &amp; procurement</h3>
+            <p data-i18n="do.c1">Finding the right products and suppliers at the right cost.</p>
+          </div>
+          <div>
+            <h3 data-i18n="do.c2t">Supplier engagement</h3>
+            <p data-i18n="do.c2">Building relationships with manufacturers in meetings, in factories and at trade fairs.</p>
+          </div>
+          <div>
+            <h3 data-i18n="do.c3t">Category management</h3>
+            <p data-i18n="do.c3">Understanding a category in depth: materials, compliance, cost drivers.</p>
+          </div>
+        </div>
+        <p class="small muted" data-i18n="do.note">Rotations so far: household &amp; hardlines, and artwork design, packaging &amp; content.</p>
+      </section>
+
+      <!-- 6 · Selected work -->
+      <section id="work">
+        <p class="eyebrow" data-i18n="work.eyebrow">Selected work</p>
+        <h2 data-i18n="work.title">A few things I've worked on</h2>
+        <div class="cards">
+          <article class="card">
+            <h3 data-i18n="work.c1t">On the ground</h3>
+            <p data-i18n="work.c1">Supplier visits in mainland China and the Canton Fair: seeing how products are really made.</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="work.c2t">Category deep-dive</h3>
+            <p data-i18n="work.c2">Kitchenware: materials, manufacturing, compliance and cost structures.</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="work.c3t">Strategy into action</h3>
+            <p data-i18n="work.c3">A sourcing action plan built on the company's long-term strategy.</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="work.c4t">Sharing the path</h3>
+            <p data-i18n="work.c4">A talk for future volunteers on how an FSJ year can lead into a career in trade.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 7 · Question: your turn -->
+      <section id="your-turn">
+        <p class="eyebrow" data-i18n="q2.eyebrow">Your turn</p>
+        <h2 data-i18n="q2.title">Which product deserves to be sourced better?</h2>
+        <p class="small" data-i18n="q2.p">Something that breaks too fast, costs too much or could be made more sustainably. I'd love to hear it.</p>
+        <textarea id="answer" rows="3" maxlength="600" data-i18n-placeholder="q2.placeholder" placeholder="e.g. kitchen knives that go dull after a month…"></textarea>
+        <div class="actions" data-send="answer" data-prefix-key="q2.prefix">
+          <button type="button" class="btn primary" data-channel="whatsapp" data-i18n="send.whatsapp">Send via WhatsApp</button>
+          <button type="button" class="btn" data-channel="linkedin" data-i18n="send.linkedin">Copy &amp; open LinkedIn</button>
+          <button type="button" class="btn" data-channel="email" data-i18n="send.email" hidden>Send by email</button>
+        </div>
+        <p class="reply" aria-live="polite"></p>
+      </section>
+
+      <!-- 8 · Languages -->
+      <section id="languages">
+        <p class="eyebrow" data-i18n="lang.eyebrow">Languages</p>
+        <h2 data-i18n="lang.title">Between Europe and Asia</h2>
+        <ul class="bars">
+          <li><span class="bar-label">Deutsch</span><span class="bar"><i style="--v:100%"></i></span><span class="bar-level" data-i18n="lang.native">native</span></li>
+          <li><span class="bar-label">English</span><span class="bar"><i style="--v:90%"></i></span><span class="bar-level" data-i18n="lang.fluent">fluent</span></li>
+          <li><span class="bar-label">中文</span><span class="bar"><i style="--v:18%"></i></span><span class="bar-level" data-i18n="lang.learning">learning</span></li>
+        </ul>
+        <p class="small" data-i18n="lang.p">Day to day I work with German, English and Chinese-speaking teams and suppliers, and I'm working on closing that last gap.</p>
+        <div class="quiz">
+          <span data-i18n="lang.quiz">Quick question: how do you say “supplier” in Mandarin?</span>
+          <button type="button" class="btn small-btn" data-reveal="quiz-answer" data-i18n="lang.reveal">Reveal</button>
+          <span id="quiz-answer" class="quiz-answer" hidden>供应商 · gōngyìngshāng</span>
+        </div>
+      </section>
+
+      <!-- 9 · Beyond work -->
+      <section id="beyond">
+        <p class="eyebrow" data-i18n="beyond.eyebrow">Beyond work</p>
+        <h2 data-i18n="beyond.title">What keeps me curious</h2>
+        <div class="cards">
+          <article class="card">
+            <h3 data-i18n="beyond.c1t">Craft &amp; menswear</h3>
+            <p data-i18n="beyond.c1">I like knowing how a good shoe is built (hello, Goodyear welt).</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="beyond.c2t">Fitness</h3>
+            <p data-i18n="beyond.c2">Training keeps me balanced.</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="beyond.c3t">Electronic music</h3>
+            <p data-i18n="beyond.c3">Always looking for the next good set.</p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="beyond.c4t">Exploring China</h3>
+            <p data-i18n="beyond.c4">Shenzhen, Guangzhou, Beijing: short trips, big impressions.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10 · What's next + question -->
+      <section id="next">
+        <p class="eyebrow" data-i18n="next.eyebrow">What's next</p>
+        <h2 data-i18n="next.title">A year of Mandarin, then merchandising.</h2>
+        <p class="small" data-i18n="next.p">After my apprenticeship I want to spend a year studying Mandarin in mainland China or Taiwan, then move into merchandising in Hong Kong or China.</p>
+        <p class="ask" data-i18n="next.ask">Where would you go?</p>
+        <div class="choices" data-question="city">
+          <button type="button" class="choice" data-answer="Beijing" data-i18n="next.beijing">Beijing</button>
+          <button type="button" class="choice" data-answer="Shanghai" data-i18n="next.shanghai">Shanghai</button>
+          <button type="button" class="choice" data-answer="Taipei" data-i18n="next.taipei">Taipei</button>
+        </div>
+        <p class="reply" aria-live="polite"></p>
+        <p class="small muted" data-i18n="next.connect">Know a programme, a team or a person I should talk to? Let's connect.</p>
+      </section>
+
+      <!-- 11 · Digital business card (EnBizCard) -->
+      <section id="card">
+        <div class="card-grid">
+          <div>
+            <p class="eyebrow" data-i18n="card.eyebrow">Let's stay in touch</p>
+            <h2 data-i18n="card.title">Save my card</h2>
+            <p class="small" data-i18n="card.p">Add me to your contacts in one tap, or scan the QR code inside the card to open it on your phone.</p>
+            <div class="actions stacked">
+              <a class="btn primary" href="card/luisherzog.vcf" download="Luis-Herzog.vcf" data-i18n="card.save">Save contact (.vcf)</a>
+              <a class="btn" href="card/" target="_blank" rel="noopener" data-i18n="card.open">Open card</a>
+              <a class="btn" href="https://linkedin.com/in/luis-herzog" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+            <p class="small muted footer-note" data-i18n="card.thanks">Thanks for scrolling. · © 2026 Luis Herzog</p>
+          </div>
+          <div class="phone">
+            <iframe src="card/" title="Luis Herzog digital business card" loading="lazy"></iframe>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@6.0.2/dist/reveal.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
